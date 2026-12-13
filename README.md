@@ -45,7 +45,10 @@ Du brauchst nur einen GitHub-Account und einen Webbrowser. Es muss nichts instal
 
 1. Öffne <https://github.com/new> (du musst eingeloggt sein).
 2. **Repository name:** `wetter-app`
-3. **Public** auswählen (das ist ok, es stehen nur Wetterdaten und die Stadtmitte-Koordinaten darin).
+3. **Private** reicht für Phase 1 (so hat Claude es angelegt, weil Claude in dieser Umgebung nur private Repositories anlegen darf).
+   Es darf aber auch **Public** sein, es stehen nur Wetterdaten und die Stadtmitte-Koordinaten darin. Für GitHub Pages (Phase 3) braucht man
+   meines Wissens im kostenlosen GitHub-Plan ein öffentliches Repository. Umstellen geht später unter **Settings → General → ganz unten
+   „Danger Zone“ → Change repository visibility**.
 4. **Alle drei Häkchen darunter leer lassen** (kein README, keine .gitignore, keine Lizenz hinzufügen).
 5. Auf **Create repository** klicken.
 
