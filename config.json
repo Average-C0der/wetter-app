@@ -1,0 +1,33 @@
+{
+  "places": [
+    {
+      "id": "wien",
+      "name": "Wien",
+      "lat": 48.2082,
+      "lon": 16.3738,
+      "stations": [
+        {"id": "11034", "name": "WIEN-INNERE STADT", "lat": 48.198333, "lon": 16.366944, "altitude_m": 177},
+        {"id": "11035", "name": "WIEN/HOHE WARTE", "lat": 48.248611, "lon": 16.356389, "altitude_m": 198}
+      ]
+    },
+    {
+      "id": "salzburg",
+      "name": "Salzburg",
+      "lat": 47.8095,
+      "lon": 13.0550,
+      "stations": [
+        {"id": "11350", "name": "SALZBURG-FREISAAL", "lat": 47.791111, "lon": 13.054167, "altitude_m": 419},
+        {"id": "11150", "name": "SALZBURG-FLUGHAFEN", "lat": 47.789444, "lon": 13.008611, "altitude_m": 430}
+      ]
+    }
+  ],
+  "models": ["geosphere_claef_austria", "icon_d2", "icon_eu", "ecmwf_ifs"],
+  "forecast_horizon_hours": 54,
+  "observation_window_hours": 8,
+  "observation_max_backfill_hours": 168,
+  "evaluation": {
+    "lead_buckets_hours": [3, 12, 24, 48],
+    "lead_tolerance_hours": 2,
+    "rain_threshold_mm": 0.1
+  }
+}

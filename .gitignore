@@ -1,0 +1,7 @@
+# Local checkout of the "data" branch (the collector writes here)
+/data/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
