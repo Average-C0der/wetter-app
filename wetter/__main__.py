@@ -16,6 +16,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data-dir", default="data", type=Path)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("collect", help="fetch forecasts and measurements and store them")
+    sub.add_parser("evaluate", help="compare stored forecasts with measurements")
     args = parser.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -29,6 +30,13 @@ def main(argv: list[str] | None = None) -> int:
         for error in result.errors:
             print(f"PROBLEM: {error}", file=sys.stderr)
         return 0 if result.ok else 1
+
+    if args.command == "evaluate":
+        from .evaluate import run
+
+        _, markdown = run(config, args.data_dir)
+        print(markdown)
+        return 0
     return 2
 
 
