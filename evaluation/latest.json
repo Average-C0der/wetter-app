@@ -1,0 +1,28 @@
+{
+ "generated_at": "2026-12-13T22:54:58Z",
+ "settings": {
+  "lead_buckets_hours": [
+   3.0,
+   12.0,
+   24.0,
+   48.0
+  ],
+  "lead_tolerance_hours": 2.0,
+  "rain_threshold_mm": 0.1,
+  "models": [
+   "geosphere_claef_austria",
+   "icon_d2",
+   "icon_eu",
+   "ecmwf_ifs"
+  ]
+ },
+ "period": {
+  "first_valid": null,
+  "last_valid": null
+ },
+ "results": [],
+ "sources": {
+  "forecasts": "Open-Meteo.com (CC BY 4.0)",
+  "observations": "GeoSphere Austria, TAWES raw data (CC BY 4.0)"
+ }
+}
