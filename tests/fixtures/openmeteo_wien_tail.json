@@ -1,0 +1,245 @@
+{
+ "_note": "Structure and values taken from a real Open-Meteo response (2026-12-13) for 48.2082/16.3738, models=geosphere_claef_austria,icon_d2,icon_eu,ecmwf_ifs. Shortened to the last 8 of 72 hours; icon_d2 ends with null because it is a 48 h model.",
+ "latitude": 48.204002,
+ "longitude": 16.3717,
+ "generationtime_ms": 165.9,
+ "utc_offset_seconds": 0,
+ "timezone": "GMT",
+ "timezone_abbreviation": "GMT",
+ "elevation": 179.0,
+ "hourly_units": {
+  "time": "unixtime",
+  "temperature_2m_geosphere_claef_austria": "°C",
+  "precipitation_geosphere_claef_austria": "mm",
+  "wind_speed_10m_geosphere_claef_austria": "km/h",
+  "wind_gusts_10m_geosphere_claef_austria": "km/h",
+  "cloud_cover_geosphere_claef_austria": "%",
+  "temperature_2m_icon_d2": "°C",
+  "precipitation_icon_d2": "mm",
+  "wind_speed_10m_icon_d2": "km/h",
+  "wind_gusts_10m_icon_d2": "km/h",
+  "cloud_cover_icon_d2": "%",
+  "temperature_2m_icon_eu": "°C",
+  "precipitation_icon_eu": "mm",
+  "wind_speed_10m_icon_eu": "km/h",
+  "wind_gusts_10m_icon_eu": "km/h",
+  "cloud_cover_icon_eu": "%",
+  "temperature_2m_ecmwf_ifs": "°C",
+  "precipitation_ecmwf_ifs": "mm",
+  "wind_speed_10m_ecmwf_ifs": "km/h",
+  "wind_gusts_10m_ecmwf_ifs": "km/h",
+  "cloud_cover_ecmwf_ifs": "%"
+ },
+ "hourly": {
+  "time": [
+   1797350400,
+   1797354000,
+   1797357600,
+   1797361200,
+   1797364800,
+   1797368400,
+   1797372000,
+   1797375600
+  ],
+  "temperature_2m_geosphere_claef_austria": [
+   8.7,
+   8.3,
+   8.1,
+   8.0,
+   8.1,
+   8.2,
+   8.0,
+   7.7
+  ],
+  "precipitation_geosphere_claef_austria": [
+   0.0,
+   0.1,
+   0.1,
+   0.1,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wind_speed_10m_geosphere_claef_austria": [
+   16.9,
+   16.2,
+   14.4,
+   14.8,
+   13.7,
+   12.6,
+   9.4,
+   9.0
+  ],
+  "wind_gusts_10m_geosphere_claef_austria": [
+   36.4,
+   37.8,
+   34.2,
+   30.6,
+   31.0,
+   27.7,
+   26.6,
+   19.8
+  ],
+  "cloud_cover_geosphere_claef_austria": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "temperature_2m_icon_d2": [
+   9.1,
+   9.2,
+   9.2,
+   9.3,
+   9.0,
+   8.1,
+   null,
+   null
+  ],
+  "precipitation_icon_d2": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   null,
+   null
+  ],
+  "wind_speed_10m_icon_d2": [
+   13.1,
+   12.4,
+   12.0,
+   11.6,
+   8.3,
+   5.6,
+   null,
+   null
+  ],
+  "wind_gusts_10m_icon_d2": [
+   31.3,
+   28.8,
+   26.3,
+   26.3,
+   24.8,
+   16.6,
+   null,
+   null
+  ],
+  "cloud_cover_icon_d2": [
+   100,
+   99,
+   98,
+   96,
+   66,
+   30,
+   null,
+   null
+  ],
+  "temperature_2m_icon_eu": [
+   8.5,
+   8.6,
+   8.6,
+   8.5,
+   8.3,
+   7.6,
+   5.8,
+   4.9
+  ],
+  "precipitation_icon_eu": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wind_speed_10m_icon_eu": [
+   10.4,
+   9.5,
+   8.6,
+   7.6,
+   3.6,
+   2.5,
+   3.6,
+   2.9
+  ],
+  "wind_gusts_10m_icon_eu": [
+   27.0,
+   23.0,
+   20.9,
+   18.4,
+   15.8,
+   7.2,
+   7.2,
+   6.8
+  ],
+  "cloud_cover_icon_eu": [
+   100,
+   100,
+   99,
+   86,
+   75,
+   25,
+   92,
+   82
+  ],
+  "temperature_2m_ecmwf_ifs": [
+   7.0,
+   7.4,
+   7.6,
+   7.5,
+   7.3,
+   7.1,
+   6.5,
+   5.5
+  ],
+  "precipitation_ecmwf_ifs": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wind_speed_10m_ecmwf_ifs": [
+   13.9,
+   14.6,
+   13.7,
+   12.8,
+   11.6,
+   10.5,
+   9.2,
+   7.2
+  ],
+  "wind_gusts_10m_ecmwf_ifs": [
+   29.9,
+   30.2,
+   30.6,
+   28.8,
+   27.0,
+   24.5,
+   22.0,
+   18.7
+  ],
+  "cloud_cover_ecmwf_ifs": [
+   100,
+   100,
+   100,
+   96,
+   91,
+   64,
+   39,
+   20
+  ]
+ }
+}
