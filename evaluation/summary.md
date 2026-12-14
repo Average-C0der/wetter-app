@@ -1,7 +1,7 @@
 # Modell-Trefferquote
 
-Stand: 2026-12-14T14:34:58Z (UTC)
-Ausgewertete Stunden: 2026-12-14T00:00:00Z bis 2026-12-14T14:00:00Z
+Stand: 2026-12-14T15:32:00Z (UTC)
+Ausgewertete Stunden: 2026-12-14T00:00:00Z bis 2026-12-14T15:00:00Z
 
 Fehler = Prognose minus Messung. **MAE** = mittlerer Betrag des Fehlers (kleiner ist besser), **Bias** = mittlerer Fehler mit Vorzeichen (positiv = Modell zu warm / zu nass). "Regen" = mindestens 0.1 mm in der Stunde. **Treffer** = Anteil der Stunden mit richtigem Ja/Nein. Wichtig: Weil es meist trocken ist, liegt auch ein Modell, das nie Regen sagt, schon bei ca. "1 − Regenanteil"; vergleiche deshalb mit der Spalte **Regenanteil**.
 
@@ -13,10 +13,10 @@ Vorlaufzeit = Zeit zwischen Abruf und Gültigkeitszeitpunkt der Prognose.
 
 | Modell | Temp. MAE | Temp. Bias | Regen: Treffer | Regenanteil | Regen erkannt | Fehlalarm | Niederschlag MAE | Wind MAE | Stunden |
 |---|---|---|---|---|---|---|---|---|---|
-| icon_eu | 0.64 °C | -0.13 °C | 86 % | 57 % | 100 % | 20 % | 0.23 mm | 3.6 km/h | 7 |
-| geosphere_claef_austria | 0.80 °C | -0.03 °C | 86 % | 57 % | 75 % | 0 % | 0.27 mm | 4.0 km/h | 7 |
-| ecmwf_ifs | 1.41 °C | -1.41 °C | 86 % | 57 % | 100 % | 20 % | 0.31 mm | 3.2 km/h | 7 |
-| icon_d2 | 1.60 °C | +0.31 °C | 100 % | 57 % | 100 % | 0 % | 0.20 mm | 4.4 km/h | 7 |
+| icon_eu | 0.60 °C | -0.07 °C | 88 % | 62 % | 100 % | 17 % | 0.30 mm | 3.3 km/h | 8 |
+| geosphere_claef_austria | 0.79 °C | +0.06 °C | 88 % | 62 % | 80 % | 0 % | 0.35 mm | 3.8 km/h | 8 |
+| ecmwf_ifs | 1.30 °C | -1.30 °C | 75 % | 62 % | 80 % | 20 % | 0.41 mm | 2.8 km/h | 8 |
+| icon_d2 | 1.49 °C | +0.36 °C | 100 % | 62 % | 100 % | 0 % | 0.25 mm | 4.2 km/h | 8 |
 
 ### Vorlaufzeit ca. 12 h (noch wenig Daten, Zahlen sind unsicher)
 
@@ -33,10 +33,10 @@ Vorlaufzeit = Zeit zwischen Abruf und Gültigkeitszeitpunkt der Prognose.
 
 | Modell | Temp. MAE | Temp. Bias | Regen: Treffer | Regenanteil | Regen erkannt | Fehlalarm | Niederschlag MAE | Wind MAE | Stunden |
 |---|---|---|---|---|---|---|---|---|---|
-| icon_eu | 0.30 °C | -0.13 °C | 71 % | 86 % | 83 % | 17 % | 0.33 mm | 5.4 km/h | 7 |
-| geosphere_claef_austria | 0.46 °C | -0.09 °C | 71 % | 86 % | 67 % | 0 % | 0.24 mm | 7.9 km/h | 7 |
-| icon_d2 | 0.47 °C | +0.41 °C | 86 % | 86 % | 100 % | 14 % | 0.24 mm | 4.2 km/h | 7 |
-| ecmwf_ifs | 2.06 °C | -2.06 °C | 86 % | 86 % | 100 % | 14 % | 0.34 mm | 1.8 km/h | 7 |
+| icon_eu | 0.27 °C | -0.10 °C | 75 % | 88 % | 86 % | 14 % | 0.36 mm | 5.4 km/h | 8 |
+| geosphere_claef_austria | 0.46 °C | -0.01 °C | 75 % | 88 % | 71 % | 0 % | 0.23 mm | 8.4 km/h | 8 |
+| icon_d2 | 0.46 °C | +0.41 °C | 88 % | 88 % | 100 % | 12 % | 0.29 mm | 4.3 km/h | 8 |
+| ecmwf_ifs | 1.95 °C | -1.95 °C | 88 % | 88 % | 100 % | 12 % | 0.36 mm | 2.1 km/h | 8 |
 
 ### Vorlaufzeit ca. 12 h (noch wenig Daten, Zahlen sind unsicher)
 
@@ -53,10 +53,10 @@ Vorlaufzeit = Zeit zwischen Abruf und Gültigkeitszeitpunkt der Prognose.
 
 | Modell | Temp. MAE | Temp. Bias | Regen: Treffer | Regenanteil | Regen erkannt | Fehlalarm | Niederschlag MAE | Wind MAE | Stunden |
 |---|---|---|---|---|---|---|---|---|---|
-| icon_eu | 0.47 °C | -0.13 °C | 79 % | 71 % | 90 % | 18 % | 0.28 mm | 4.5 km/h | 14 |
-| geosphere_claef_austria | 0.63 °C | -0.06 °C | 79 % | 71 % | 70 % | 0 % | 0.26 mm | 5.9 km/h | 14 |
-| icon_d2 | 1.04 °C | +0.36 °C | 93 % | 71 % | 100 % | 9 % | 0.22 mm | 4.3 km/h | 14 |
-| ecmwf_ifs | 1.74 °C | -1.74 °C | 86 % | 71 % | 100 % | 17 % | 0.33 mm | 2.5 km/h | 14 |
+| icon_eu | 0.44 °C | -0.09 °C | 81 % | 75 % | 92 % | 15 % | 0.33 mm | 4.4 km/h | 16 |
+| geosphere_claef_austria | 0.62 °C | +0.03 °C | 81 % | 75 % | 75 % | 0 % | 0.29 mm | 6.1 km/h | 16 |
+| icon_d2 | 0.97 °C | +0.39 °C | 94 % | 75 % | 100 % | 8 % | 0.27 mm | 4.3 km/h | 16 |
+| ecmwf_ifs | 1.62 °C | -1.62 °C | 81 % | 75 % | 92 % | 15 % | 0.39 mm | 2.5 km/h | 16 |
 
 ### Vorlaufzeit ca. 12 h (noch wenig Daten, Zahlen sind unsicher)
 

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:34:58Z",
+ "generated_at": "2026-12-14T15:32:00Z",
  "settings": {
   "lead_buckets_hours": [
    3.0,
@@ -18,7 +18,7 @@
  },
  "period": {
   "first_valid": "2026-12-14T00:00:00Z",
-  "last_valid": "2026-12-14T14:00:00Z"
+  "last_valid": "2026-12-14T15:00:00Z"
  },
  "results": [
   {
@@ -26,30 +26,30 @@
    "model": "ecmwf_ifs",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
-    "mae_c": 2.06,
-    "bias_c": -2.06
+    "n": 8,
+    "mae_c": 1.95,
+    "bias_c": -1.95
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.343,
-    "bias_mm": 0.343
+    "n": 8,
+    "mae_mm": 0.363,
+    "bias_mm": 0.363
    },
    "rain": {
-    "n": 7,
-    "accuracy": 0.857,
+    "n": 8,
+    "accuracy": 0.875,
     "rain_detected": 1.0,
-    "false_alarm_ratio": 0.143,
-    "observed_rain_share": 0.857,
-    "hits": 6,
+    "false_alarm_ratio": 0.125,
+    "observed_rain_share": 0.875,
+    "hits": 7,
     "false_alarms": 1,
     "misses": 0,
     "correct_dry": 0
    },
    "wind": {
-    "n": 7,
-    "mae_kmh": 1.8,
-    "bias_kmh": 1.3
+    "n": 8,
+    "mae_kmh": 2.1,
+    "bias_kmh": 1.7
    }
   },
   {
@@ -88,30 +88,30 @@
    "model": "geosphere_claef_austria",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
+    "n": 8,
     "mae_c": 0.46,
-    "bias_c": -0.09
+    "bias_c": -0.01
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.243,
-    "bias_mm": -0.014
+    "n": 8,
+    "mae_mm": 0.225,
+    "bias_mm": 0.0
    },
    "rain": {
-    "n": 7,
-    "accuracy": 0.714,
-    "rain_detected": 0.667,
+    "n": 8,
+    "accuracy": 0.75,
+    "rain_detected": 0.714,
     "false_alarm_ratio": 0.0,
-    "observed_rain_share": 0.857,
-    "hits": 4,
+    "observed_rain_share": 0.875,
+    "hits": 5,
     "false_alarms": 0,
     "misses": 2,
     "correct_dry": 1
    },
    "wind": {
-    "n": 7,
-    "mae_kmh": 7.9,
-    "bias_kmh": 7.9
+    "n": 8,
+    "mae_kmh": 8.4,
+    "bias_kmh": 8.4
    }
   },
   {
@@ -150,30 +150,30 @@
    "model": "icon_d2",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
-    "mae_c": 0.47,
+    "n": 8,
+    "mae_c": 0.46,
     "bias_c": 0.41
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.243,
-    "bias_mm": 0.157
+    "n": 8,
+    "mae_mm": 0.287,
+    "bias_mm": 0.213
    },
    "rain": {
-    "n": 7,
-    "accuracy": 0.857,
+    "n": 8,
+    "accuracy": 0.875,
     "rain_detected": 1.0,
-    "false_alarm_ratio": 0.143,
-    "observed_rain_share": 0.857,
-    "hits": 6,
+    "false_alarm_ratio": 0.125,
+    "observed_rain_share": 0.875,
+    "hits": 7,
     "false_alarms": 1,
     "misses": 0,
     "correct_dry": 0
    },
    "wind": {
-    "n": 7,
-    "mae_kmh": 4.2,
-    "bias_kmh": 3.0
+    "n": 8,
+    "mae_kmh": 4.3,
+    "bias_kmh": 3.3
    }
   },
   {
@@ -212,28 +212,28 @@
    "model": "icon_eu",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
-    "mae_c": 0.3,
-    "bias_c": -0.13
+    "n": 8,
+    "mae_c": 0.27,
+    "bias_c": -0.1
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.329,
-    "bias_mm": 0.214
+    "n": 8,
+    "mae_mm": 0.362,
+    "bias_mm": 0.263
    },
    "rain": {
-    "n": 7,
-    "accuracy": 0.714,
-    "rain_detected": 0.833,
-    "false_alarm_ratio": 0.167,
-    "observed_rain_share": 0.857,
-    "hits": 5,
+    "n": 8,
+    "accuracy": 0.75,
+    "rain_detected": 0.857,
+    "false_alarm_ratio": 0.143,
+    "observed_rain_share": 0.875,
+    "hits": 6,
     "false_alarms": 1,
     "misses": 1,
     "correct_dry": 0
    },
    "wind": {
-    "n": 7,
+    "n": 8,
     "mae_kmh": 5.4,
     "bias_kmh": 5.4
    }
@@ -274,30 +274,30 @@
    "model": "ecmwf_ifs",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
-    "mae_c": 1.41,
-    "bias_c": -1.41
+    "n": 8,
+    "mae_c": 1.3,
+    "bias_c": -1.3
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.314,
-    "bias_mm": -0.114
+    "n": 8,
+    "mae_mm": 0.413,
+    "bias_mm": -0.237
    },
    "rain": {
-    "n": 7,
-    "accuracy": 0.857,
-    "rain_detected": 1.0,
+    "n": 8,
+    "accuracy": 0.75,
+    "rain_detected": 0.8,
     "false_alarm_ratio": 0.2,
-    "observed_rain_share": 0.571,
+    "observed_rain_share": 0.625,
     "hits": 4,
     "false_alarms": 1,
-    "misses": 0,
+    "misses": 1,
     "correct_dry": 2
    },
    "wind": {
-    "n": 7,
-    "mae_kmh": 3.2,
-    "bias_kmh": -2.9
+    "n": 8,
+    "mae_kmh": 2.8,
+    "bias_kmh": -2.5
    }
   },
   {
@@ -336,30 +336,30 @@
    "model": "geosphere_claef_austria",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
-    "mae_c": 0.8,
-    "bias_c": -0.03
+    "n": 8,
+    "mae_c": 0.79,
+    "bias_c": 0.06
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.271,
-    "bias_mm": -0.129
+    "n": 8,
+    "mae_mm": 0.35,
+    "bias_mm": -0.225
    },
    "rain": {
-    "n": 7,
-    "accuracy": 0.857,
-    "rain_detected": 0.75,
+    "n": 8,
+    "accuracy": 0.875,
+    "rain_detected": 0.8,
     "false_alarm_ratio": 0.0,
-    "observed_rain_share": 0.571,
-    "hits": 3,
+    "observed_rain_share": 0.625,
+    "hits": 4,
     "false_alarms": 0,
     "misses": 1,
     "correct_dry": 3
    },
    "wind": {
-    "n": 7,
-    "mae_kmh": 4.0,
-    "bias_kmh": -4.0
+    "n": 8,
+    "mae_kmh": 3.8,
+    "bias_kmh": -3.8
    }
   },
   {
@@ -398,30 +398,30 @@
    "model": "icon_d2",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
-    "mae_c": 1.6,
-    "bias_c": 0.31
+    "n": 8,
+    "mae_c": 1.49,
+    "bias_c": 0.36
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.2,
-    "bias_mm": -0.143
+    "n": 8,
+    "mae_mm": 0.25,
+    "bias_mm": -0.2
    },
    "rain": {
-    "n": 7,
+    "n": 8,
     "accuracy": 1.0,
     "rain_detected": 1.0,
     "false_alarm_ratio": 0.0,
-    "observed_rain_share": 0.571,
-    "hits": 4,
+    "observed_rain_share": 0.625,
+    "hits": 5,
     "false_alarms": 0,
     "misses": 0,
     "correct_dry": 3
    },
    "wind": {
-    "n": 7,
-    "mae_kmh": 4.4,
-    "bias_kmh": -4.4
+    "n": 8,
+    "mae_kmh": 4.2,
+    "bias_kmh": -4.2
    }
   },
   {
@@ -460,30 +460,30 @@
    "model": "icon_eu",
    "lead_hours": 3.0,
    "temp": {
-    "n": 7,
-    "mae_c": 0.64,
-    "bias_c": -0.13
+    "n": 8,
+    "mae_c": 0.6,
+    "bias_c": -0.07
    },
    "precip": {
-    "n": 7,
-    "mae_mm": 0.229,
-    "bias_mm": -0.171
+    "n": 8,
+    "mae_mm": 0.3,
+    "bias_mm": -0.25
    },
    "rain": {
-    "n": 7,
-    "accuracy": 0.857,
+    "n": 8,
+    "accuracy": 0.875,
     "rain_detected": 1.0,
-    "false_alarm_ratio": 0.2,
-    "observed_rain_share": 0.571,
-    "hits": 4,
+    "false_alarm_ratio": 0.167,
+    "observed_rain_share": 0.625,
+    "hits": 5,
     "false_alarms": 1,
     "misses": 0,
     "correct_dry": 2
    },
    "wind": {
-    "n": 7,
-    "mae_kmh": 3.6,
-    "bias_kmh": -2.8
+    "n": 8,
+    "mae_kmh": 3.3,
+    "bias_kmh": -2.3
    }
   },
   {
@@ -522,30 +522,30 @@
    "model": "ecmwf_ifs",
    "lead_hours": 3.0,
    "temp": {
-    "n": 14,
-    "mae_c": 1.74,
-    "bias_c": -1.74
+    "n": 16,
+    "mae_c": 1.62,
+    "bias_c": -1.62
    },
    "precip": {
-    "n": 14,
-    "mae_mm": 0.329,
-    "bias_mm": 0.114
+    "n": 16,
+    "mae_mm": 0.388,
+    "bias_mm": 0.063
    },
    "rain": {
-    "n": 14,
-    "accuracy": 0.857,
-    "rain_detected": 1.0,
-    "false_alarm_ratio": 0.167,
-    "observed_rain_share": 0.714,
-    "hits": 10,
+    "n": 16,
+    "accuracy": 0.812,
+    "rain_detected": 0.917,
+    "false_alarm_ratio": 0.154,
+    "observed_rain_share": 0.75,
+    "hits": 11,
     "false_alarms": 2,
-    "misses": 0,
+    "misses": 1,
     "correct_dry": 2
    },
    "wind": {
-    "n": 14,
+    "n": 16,
     "mae_kmh": 2.5,
-    "bias_kmh": -0.8
+    "bias_kmh": -0.4
    }
   },
   {
@@ -584,30 +584,30 @@
    "model": "geosphere_claef_austria",
    "lead_hours": 3.0,
    "temp": {
-    "n": 14,
-    "mae_c": 0.63,
-    "bias_c": -0.06
+    "n": 16,
+    "mae_c": 0.62,
+    "bias_c": 0.03
    },
    "precip": {
-    "n": 14,
-    "mae_mm": 0.257,
-    "bias_mm": -0.071
+    "n": 16,
+    "mae_mm": 0.288,
+    "bias_mm": -0.113
    },
    "rain": {
-    "n": 14,
-    "accuracy": 0.786,
-    "rain_detected": 0.7,
+    "n": 16,
+    "accuracy": 0.812,
+    "rain_detected": 0.75,
     "false_alarm_ratio": 0.0,
-    "observed_rain_share": 0.714,
-    "hits": 7,
+    "observed_rain_share": 0.75,
+    "hits": 9,
     "false_alarms": 0,
     "misses": 3,
     "correct_dry": 4
    },
    "wind": {
-    "n": 14,
-    "mae_kmh": 5.9,
-    "bias_kmh": 1.9
+    "n": 16,
+    "mae_kmh": 6.1,
+    "bias_kmh": 2.3
    }
   },
   {
@@ -646,30 +646,30 @@
    "model": "icon_d2",
    "lead_hours": 3.0,
    "temp": {
-    "n": 14,
-    "mae_c": 1.04,
-    "bias_c": 0.36
+    "n": 16,
+    "mae_c": 0.97,
+    "bias_c": 0.39
    },
    "precip": {
-    "n": 14,
-    "mae_mm": 0.221,
-    "bias_mm": 0.007
+    "n": 16,
+    "mae_mm": 0.269,
+    "bias_mm": 0.006
    },
    "rain": {
-    "n": 14,
-    "accuracy": 0.929,
+    "n": 16,
+    "accuracy": 0.938,
     "rain_detected": 1.0,
-    "false_alarm_ratio": 0.091,
-    "observed_rain_share": 0.714,
-    "hits": 10,
+    "false_alarm_ratio": 0.077,
+    "observed_rain_share": 0.75,
+    "hits": 12,
     "false_alarms": 1,
     "misses": 0,
     "correct_dry": 3
    },
    "wind": {
-    "n": 14,
+    "n": 16,
     "mae_kmh": 4.3,
-    "bias_kmh": -0.7
+    "bias_kmh": -0.4
    }
   },
   {
@@ -708,30 +708,30 @@
    "model": "icon_eu",
    "lead_hours": 3.0,
    "temp": {
-    "n": 14,
-    "mae_c": 0.47,
-    "bias_c": -0.13
+    "n": 16,
+    "mae_c": 0.44,
+    "bias_c": -0.09
    },
    "precip": {
-    "n": 14,
-    "mae_mm": 0.279,
-    "bias_mm": 0.021
+    "n": 16,
+    "mae_mm": 0.331,
+    "bias_mm": 0.006
    },
    "rain": {
-    "n": 14,
-    "accuracy": 0.786,
-    "rain_detected": 0.9,
-    "false_alarm_ratio": 0.182,
-    "observed_rain_share": 0.714,
-    "hits": 9,
+    "n": 16,
+    "accuracy": 0.812,
+    "rain_detected": 0.917,
+    "false_alarm_ratio": 0.154,
+    "observed_rain_share": 0.75,
+    "hits": 11,
     "false_alarms": 2,
     "misses": 1,
     "correct_dry": 2
    },
    "wind": {
-    "n": 14,
-    "mae_kmh": 4.5,
-    "bias_kmh": 1.3
+    "n": 16,
+    "mae_kmh": 4.4,
+    "bias_kmh": 1.6
    }
   },
   {
