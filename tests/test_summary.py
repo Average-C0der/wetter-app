@@ -169,6 +169,8 @@ def test_clock_uses_vienna_time_including_summer_time():
     assert summary.clock(datetime(2026, 12, 14, 16, 0, tzinfo=UTC)) == "17 Uhr"
     assert summary.clock(datetime(2026, 7, 1, 15, 0, tzinfo=UTC)) == "17 Uhr"
     assert summary.clock(datetime(2026, 12, 14, 12, 15, tzinfo=UTC)) == "13:15 Uhr"
+    assert summary.clock(datetime(2026, 12, 14, 23, 0, tzinfo=UTC)) == "Mitternacht"  # 00:00 in Vienna
+    assert summary.clock(datetime(2026, 12, 14, 23, 15, tzinfo=UTC)) == "0:15 Uhr"
 
 
 # ------------------------------------------------------------------ advice

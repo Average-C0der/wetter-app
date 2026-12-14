@@ -17,6 +17,8 @@ def main(argv: list[str] | None = None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("collect", help="fetch forecasts and measurements and store them")
     sub.add_parser("evaluate", help="compare stored forecasts with measurements")
+    build_parser = sub.add_parser("build", help="write weather.json for every place")
+    build_parser.add_argument("--out", default="live", type=Path, help="output folder (default: live)")
     args = parser.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -36,6 +38,15 @@ def main(argv: list[str] | None = None) -> int:
 
         _, markdown = run(config, args.data_dir)
         print(markdown)
+        return 0
+
+    if args.command == "build":
+        from .build import build_all
+
+        result = build_all(config, args.data_dir, args.out)
+        print(f"Wrote weather.json for: {', '.join(result.places)}")
+        for problem in result.problems:
+            print(f"HINWEIS: {problem}", file=sys.stderr)
         return 0
     return 2
 

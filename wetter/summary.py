@@ -39,9 +39,11 @@ def floor_hour(dt: datetime) -> datetime:
 
 
 def clock(dt: datetime) -> str:
-    """Vienna wall-clock time in 24 h style: '17 Uhr' or '17:15 Uhr'."""
+    """Vienna wall-clock time in 24 h style: '17 Uhr', '17:15 Uhr' or 'Mitternacht'."""
     local = dt.astimezone(VIENNA)
-    return f"{local.hour} Uhr" if local.minute == 0 else f"{local.hour}:{local.minute:02d} Uhr"
+    if local.minute == 0:
+        return "Mitternacht" if local.hour == 0 else f"{local.hour} Uhr"
+    return f"{local.hour}:{local.minute:02d} Uhr"
 
 
 def _median(values: list[float]) -> float | None:
