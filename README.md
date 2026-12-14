@@ -149,8 +149,8 @@ Jeder Lauf der beiden Workflows ersetzt den Branch `live` komplett und aktualisi
 4. Ab jetzt öffnet das Symbol „Wetter“ die Seite wie eine App, ohne Adressleiste. Sie startet auch ohne Netz mit dem zuletzt gespeicherten Stand.
 
 Was die Seite zeigt: oben das aktuelle Wetter aus der Messung mit dem Satz, der Modellübereinstimmung, Station samt Entfernung und Alter der Messung
-und den Regenstreifen der nächsten 3 Stunden; darunter ein Diagramm der nächsten 48 Stunden (Temperatur, Regen, Wind, mit Finger scrubben, viermal
-dieselbe feste Farbe pro Modell), dazu eine Tabellenansicht; zuletzt die gemessene Trefferquote pro Modell und Vorlaufzeit. Hell und Dunkel folgen der Einstellung des iPhones.
+und den Regenstreifen der nächsten 3 Stunden; darunter ein Diagramm der nächsten 48 Stunden (Temperatur, Regen, Wind, mit Finger scrubben, 
+pro Modell immer dieselbe Farbe), dazu eine Tabellenansicht; zuletzt die gemessene Trefferquote pro Modell und Vorlaufzeit. Hell und Dunkel folgen der Einstellung des iPhones.
 Kein Tracking, keine Werbung, keine Cookies; gespeichert wird nur die zuletzt geladene Datei auf dem Gerät.
 
 ### Das Widget (Home- und Sperrbildschirm)
