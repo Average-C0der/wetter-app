@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:54:58Z",
+ "generated_at": "2026-12-14T10:43:54Z",
  "settings": {
   "lead_buckets_hours": [
    3.0,
@@ -17,10 +17,755 @@
   ]
  },
  "period": {
-  "first_valid": null,
-  "last_valid": null
+  "first_valid": "2026-12-14T00:00:00Z",
+  "last_valid": "2026-12-14T10:00:00Z"
  },
- "results": [],
+ "results": [
+  {
+   "place": "salzburg",
+   "model": "ecmwf_ifs",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 2.45,
+    "bias_c": -2.45
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.3,
+    "bias_mm": 0.3
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 0.75,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.25,
+    "observed_rain_share": 0.75,
+    "hits": 3,
+    "false_alarms": 1,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 2.0,
+    "bias_kmh": 1.2
+   }
+  },
+  {
+   "place": "salzburg",
+   "model": "ecmwf_ifs",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 1.7,
+    "bias_c": -1.7
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 0.95,
+    "bias_mm": -0.35
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 2.1,
+    "bias_kmh": 0.1
+   }
+  },
+  {
+   "place": "salzburg",
+   "model": "geosphere_claef_austria",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.47,
+    "bias_c": -0.47
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.2,
+    "bias_mm": -0.15
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 0.5,
+    "rain_detected": 0.333,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 0.75,
+    "hits": 1,
+    "false_alarms": 0,
+    "misses": 2,
+    "correct_dry": 1
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 8.1,
+    "bias_kmh": 8.1
+   }
+  },
+  {
+   "place": "salzburg",
+   "model": "geosphere_claef_austria",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 0.55,
+    "bias_c": 0.15
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 1.15,
+    "bias_mm": -1.15
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 9.9,
+    "bias_kmh": 9.9
+   }
+  },
+  {
+   "place": "salzburg",
+   "model": "icon_d2",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.3,
+    "bias_c": 0.2
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.2,
+    "bias_mm": 0.1
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 0.75,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.25,
+    "observed_rain_share": 0.75,
+    "hits": 3,
+    "false_alarms": 1,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 2.7,
+    "bias_kmh": 0.6
+   }
+  },
+  {
+   "place": "salzburg",
+   "model": "icon_d2",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 0.65,
+    "bias_c": 0.35
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 0.9,
+    "bias_mm": -0.4
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 0.9,
+    "bias_kmh": -0.6
+   }
+  },
+  {
+   "place": "salzburg",
+   "model": "icon_eu",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.4,
+    "bias_c": -0.35
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.125,
+    "bias_mm": -0.075
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 0.5,
+    "rain_detected": 0.667,
+    "false_alarm_ratio": 0.333,
+    "observed_rain_share": 0.75,
+    "hits": 2,
+    "false_alarms": 1,
+    "misses": 1,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 6.8,
+    "bias_kmh": 6.8
+   }
+  },
+  {
+   "place": "salzburg",
+   "model": "icon_eu",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 0.6,
+    "bias_c": -0.4
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 1.1,
+    "bias_mm": -0.6
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 1.8,
+    "bias_kmh": 0.8
+   }
+  },
+  {
+   "place": "wien",
+   "model": "ecmwf_ifs",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 2.1,
+    "bias_c": -2.1
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.075,
+    "bias_mm": -0.025
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 0.75,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.5,
+    "observed_rain_share": 0.25,
+    "hits": 1,
+    "false_alarms": 1,
+    "misses": 0,
+    "correct_dry": 2
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 4.2,
+    "bias_kmh": -4.2
+   }
+  },
+  {
+   "place": "wien",
+   "model": "ecmwf_ifs",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 1.9,
+    "bias_c": -1.9
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 0.85,
+    "bias_mm": -0.85
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 1.8,
+    "bias_kmh": 0.6
+   }
+  },
+  {
+   "place": "wien",
+   "model": "geosphere_claef_austria",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.73,
+    "bias_c": -0.73
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.1,
+    "bias_mm": -0.1
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 0.75,
+    "rain_detected": 0.0,
+    "false_alarm_ratio": null,
+    "observed_rain_share": 0.25,
+    "hits": 0,
+    "false_alarms": 0,
+    "misses": 1,
+    "correct_dry": 3
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 4.4,
+    "bias_kmh": -4.4
+   }
+  },
+  {
+   "place": "wien",
+   "model": "geosphere_claef_austria",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 0.45,
+    "bias_c": -0.35
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 0.5,
+    "bias_mm": -0.1
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 1.6,
+    "bias_kmh": 0.2
+   }
+  },
+  {
+   "place": "wien",
+   "model": "icon_d2",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 1.12,
+    "bias_c": -1.12
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.025,
+    "bias_mm": -0.025
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 0.25,
+    "hits": 1,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 3
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 6.4,
+    "bias_kmh": -6.4
+   }
+  },
+  {
+   "place": "wien",
+   "model": "icon_d2",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 0.6,
+    "bias_c": 0.6
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 1.2,
+    "bias_mm": -1.2
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 2.5,
+    "bias_kmh": -2.5
+   }
+  },
+  {
+   "place": "wien",
+   "model": "icon_eu",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.68,
+    "bias_c": -0.68
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.075,
+    "bias_mm": -0.025
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 0.75,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.5,
+    "observed_rain_share": 0.25,
+    "hits": 1,
+    "false_alarms": 1,
+    "misses": 0,
+    "correct_dry": 2
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 5.3,
+    "bias_kmh": -5.3
+   }
+  },
+  {
+   "place": "wien",
+   "model": "icon_eu",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 2,
+    "mae_c": 0.35,
+    "bias_c": 0.15
+   },
+   "precip": {
+    "n": 2,
+    "mae_mm": 1.0,
+    "bias_mm": -1.0
+   },
+   "rain": {
+    "n": 2,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 2,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 2,
+    "mae_kmh": 2.3,
+    "bias_kmh": -1.0
+   }
+  },
+  {
+   "place": "alle",
+   "model": "ecmwf_ifs",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 8,
+    "mae_c": 2.27,
+    "bias_c": -2.27
+   },
+   "precip": {
+    "n": 8,
+    "mae_mm": 0.188,
+    "bias_mm": 0.138
+   },
+   "rain": {
+    "n": 8,
+    "accuracy": 0.75,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.333,
+    "observed_rain_share": 0.5,
+    "hits": 4,
+    "false_alarms": 2,
+    "misses": 0,
+    "correct_dry": 2
+   },
+   "wind": {
+    "n": 8,
+    "mae_kmh": 3.1,
+    "bias_kmh": -1.5
+   }
+  },
+  {
+   "place": "alle",
+   "model": "ecmwf_ifs",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 1.8,
+    "bias_c": -1.8
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.9,
+    "bias_mm": -0.6
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 4,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 2.0,
+    "bias_kmh": 0.3
+   }
+  },
+  {
+   "place": "alle",
+   "model": "geosphere_claef_austria",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 8,
+    "mae_c": 0.6,
+    "bias_c": -0.6
+   },
+   "precip": {
+    "n": 8,
+    "mae_mm": 0.15,
+    "bias_mm": -0.125
+   },
+   "rain": {
+    "n": 8,
+    "accuracy": 0.625,
+    "rain_detected": 0.25,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 0.5,
+    "hits": 1,
+    "false_alarms": 0,
+    "misses": 3,
+    "correct_dry": 4
+   },
+   "wind": {
+    "n": 8,
+    "mae_kmh": 6.2,
+    "bias_kmh": 1.9
+   }
+  },
+  {
+   "place": "alle",
+   "model": "geosphere_claef_austria",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.5,
+    "bias_c": -0.1
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 0.825,
+    "bias_mm": -0.625
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 4,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 5.8,
+    "bias_kmh": 5.0
+   }
+  },
+  {
+   "place": "alle",
+   "model": "icon_d2",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 8,
+    "mae_c": 0.71,
+    "bias_c": -0.46
+   },
+   "precip": {
+    "n": 8,
+    "mae_mm": 0.113,
+    "bias_mm": 0.038
+   },
+   "rain": {
+    "n": 8,
+    "accuracy": 0.875,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.2,
+    "observed_rain_share": 0.5,
+    "hits": 4,
+    "false_alarms": 1,
+    "misses": 0,
+    "correct_dry": 3
+   },
+   "wind": {
+    "n": 8,
+    "mae_kmh": 4.5,
+    "bias_kmh": -2.9
+   }
+  },
+  {
+   "place": "alle",
+   "model": "icon_d2",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.62,
+    "bias_c": 0.48
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 1.05,
+    "bias_mm": -0.8
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 4,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 1.7,
+    "bias_kmh": -1.5
+   }
+  },
+  {
+   "place": "alle",
+   "model": "icon_eu",
+   "lead_hours": 3.0,
+   "temp": {
+    "n": 8,
+    "mae_c": 0.54,
+    "bias_c": -0.51
+   },
+   "precip": {
+    "n": 8,
+    "mae_mm": 0.1,
+    "bias_mm": -0.05
+   },
+   "rain": {
+    "n": 8,
+    "accuracy": 0.625,
+    "rain_detected": 0.75,
+    "false_alarm_ratio": 0.4,
+    "observed_rain_share": 0.5,
+    "hits": 3,
+    "false_alarms": 2,
+    "misses": 1,
+    "correct_dry": 2
+   },
+   "wind": {
+    "n": 8,
+    "mae_kmh": 6.1,
+    "bias_kmh": 0.8
+   }
+  },
+  {
+   "place": "alle",
+   "model": "icon_eu",
+   "lead_hours": 12.0,
+   "temp": {
+    "n": 4,
+    "mae_c": 0.48,
+    "bias_c": -0.12
+   },
+   "precip": {
+    "n": 4,
+    "mae_mm": 1.05,
+    "bias_mm": -0.8
+   },
+   "rain": {
+    "n": 4,
+    "accuracy": 1.0,
+    "rain_detected": 1.0,
+    "false_alarm_ratio": 0.0,
+    "observed_rain_share": 1.0,
+    "hits": 4,
+    "false_alarms": 0,
+    "misses": 0,
+    "correct_dry": 0
+   },
+   "wind": {
+    "n": 4,
+    "mae_kmh": 2.0,
+    "bias_kmh": -0.1
+   }
+  }
+ ],
  "sources": {
   "forecasts": "Open-Meteo.com (CC BY 4.0)",
   "observations": "GeoSphere Austria, TAWES raw data (CC BY 4.0)"
