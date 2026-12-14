@@ -1,6 +1,6 @@
 # Modell-Trefferquote
 
-Stand: 2026-12-14T10:43:54Z (UTC)
+Stand: 2026-12-14T10:59:51Z (UTC)
 Ausgewertete Stunden: 2026-12-14T00:00:00Z bis 2026-12-14T10:00:00Z
 
 Fehler = Prognose minus Messung. **MAE** = mittlerer Betrag des Fehlers (kleiner ist besser), **Bias** = mittlerer Fehler mit Vorzeichen (positiv = Modell zu warm / zu nass). "Regen" = mindestens 0.1 mm in der Stunde. **Treffer** = Anteil der Stunden mit richtigem Ja/Nein. Wichtig: Weil es meist trocken ist, liegt auch ein Modell, das nie Regen sagt, schon bei ca. "1 − Regenanteil"; vergleiche deshalb mit der Spalte **Regenanteil**.
