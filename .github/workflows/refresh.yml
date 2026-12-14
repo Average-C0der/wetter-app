@@ -1,0 +1,44 @@
+name: Refresh live weather
+
+# A light job every 30 minutes: fetches fresh station measurements and the INCA
+# nowcast, combines them with the forecasts already stored on the data branch
+# and republishes weather.json to the "live" branch. It does not store anything
+# on the data branch (the 3-hourly collect job does that).
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-live
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the code (main)
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check out the data branch into ./data
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+
+      - name: Build weather.json
+        run: python -m wetter --data-dir data build --out live
+
+      - name: Publish to the live branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bash scripts/publish_live.sh live

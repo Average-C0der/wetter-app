@@ -55,6 +55,17 @@ jobs:
         continue-on-error: true
         run: python -m wetter --data-dir data evaluate
 
+      - name: Build weather.json for the app
+        id: build
+        continue-on-error: true
+        run: python -m wetter --data-dir data build --out live
+
+      - name: Publish weather.json to the live branch
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bash scripts/publish_live.sh live
+
       - name: Show the evaluation on the run page
         if: always()
         run: |
@@ -82,8 +93,8 @@ jobs:
           exit 1
 
       - name: Fail this run if collecting or evaluating had problems
-        if: steps.collect.outcome == 'failure' || steps.evaluate.outcome == 'failure'
+        if: steps.collect.outcome == 'failure' || steps.evaluate.outcome == 'failure' || steps.build.outcome == 'failure'
         run: |
-          echo "collect: ${{ steps.collect.outcome }}, evaluate: ${{ steps.evaluate.outcome }}"
+          echo "collect: ${{ steps.collect.outcome }}, evaluate: ${{ steps.evaluate.outcome }}, build: ${{ steps.build.outcome }}"
           echo "See the step logs above. Partial data was still saved."
           exit 1
