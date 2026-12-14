@@ -129,6 +129,8 @@ darum sind sie ohne Anmeldung erreichbar, zum Beispiel
 **Wichtige Grenzen (ehrlich):**
 
 * **Kein Live-Wert.** Die Datei wird alle 30 Minuten (und beim Sammeln) erneuert, GitHub kann das verzögern. Das **Alter der Messung** steht deshalb immer dabei. Ein Widget auf dem iPhone aktualisiert sich außerdem nur, wann iOS es erlaubt.
+* **Zwischenspeicher:** Die öffentliche Adresse (`raw.githubusercontent.com`) liefert eine Datei bis zu **5 Minuten lang** unverändert aus (gemessen: `Cache-Control: max-age=300`). Direkt im Branch `live` auf GitHub ist sie immer aktuell.
+* **GitHub-Zeitplan:** Bei diesem Repository hat GitHub die geplanten Läufe bis zum 14.12.2026 mittags nicht von selbst gestartet (0 Läufe in über 12 Stunden, Ursache unbekannt). Als Ersatz löst Claude die Workflows stündlich aus, solange diese Sitzung besteht. Wer das später ohne Claude will: im Reiter Actions von Hand „Run workflow“ drücken.
 * **Nowcast-Einheit nicht bestätigt:** Die GeoSphere-Beschreibung sagt nicht ausdrücklich, ob `rr` Millimeter pro 15 Minuten oder pro Stunde ist (die Einheit `kg m-2` spricht für „Menge pro Schritt“). Deshalb nutze ich den Nowcast nur grob (Regen ja/nein, ab wann, bis wann) und zeige keine Intensität daraus an. Auch ob ein Wert die 15 Minuten *vor* oder *nach* seinem Zeitstempel meint, ist offen; die Zeitangaben sind darum auf eine Viertelstunde genau.
 * **Die Modelle sind noch nicht gewichtet.** Alle zählen gleich. Erst wenn die Trefferquote aus Phase 1 genug Daten hat, kann das Gewicht daran hängen.
 * Die Station liegt nicht an der Stadtmitte; „Jetzt“ ist der Wert dieser Station.
