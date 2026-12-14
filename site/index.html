@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wetter</title>
+<meta name="description" content="Privates Wetter für Wien und Salzburg">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wetter">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header class="top">
+    <div class="tabs" role="tablist" aria-label="Ort" id="place-tabs"></div>
+    <p class="updated" id="updated" aria-live="polite"></p>
+  </header>
+
+  <p class="banner" id="banner" hidden></p>
+
+  <section class="card now" id="now" aria-label="Jetzt">
+    <div class="hero" id="hero"><span id="hero-temp">–</span><span class="hero-unit">°C</span></div>
+    <p class="sentence" id="sentence">Lade …</p>
+    <p class="agree" id="agree"></p>
+    <p class="station" id="station"></p>
+    <dl class="stats" id="stats"></dl>
+    <div id="nowcast" hidden>
+      <h2 class="small-title">Regen in den nächsten 3 Stunden <span class="muted">(Radar-Kurzfristprognose INCA)</span></h2>
+      <div class="strip" id="nowcast-strip" role="img" aria-label="Regen in den nächsten 3 Stunden"></div>
+      <div class="strip-axis"><span id="nowcast-from"></span><span id="nowcast-to"></span></div>
+    </div>
+  </section>
+
+  <section class="card" aria-label="Prognose der nächsten 48 Stunden">
+    <h2>Nächste 48 Stunden</h2>
+    <p class="hint">Mit dem Finger über das Diagramm ziehen (oder mit den Pfeiltasten).</p>
+    <ul class="legend" id="legend" aria-label="Modelle"></ul>
+    <div class="readout" id="readout" aria-live="off"></div>
+    <div class="chart-wrap"><svg id="chart" tabindex="0" role="img" aria-label="Temperatur, Regen und Wind der nächsten 48 Stunden für vier Wettermodelle"></svg></div>
+    <details class="table-view" id="table-view">
+      <summary>Zahlen als Tabelle</summary>
+      <div class="tablewrap" id="table-body"></div>
+    </details>
+  </section>
+
+  <section class="card" aria-label="Trefferquote der Modelle">
+    <h2>Wie gut waren die Modelle?</h2>
+    <p class="hint" id="eval-intro"></p>
+    <div class="chips" id="lead-chips" role="group" aria-label="Vorlaufzeit"></div>
+    <div id="eval-body"></div>
+  </section>
+
+  <section class="card" aria-label="Widget">
+    <h2>Widget für den iPhone-Bildschirm</h2>
+    <p class="hint">Zeigt Temperatur und den Satz oben, auch auf dem Sperrbildschirm (ab iOS 16). Dafür braucht es die kostenlose App „Scriptable“.</p>
+    <ol class="steps">
+      <li>„Scriptable“ aus dem App Store laden und einmal öffnen.</li>
+      <li>Hier auf „Code kopieren“ tippen.</li>
+      <li>In Scriptable oben rechts auf <b>+</b> tippen, den Code einfügen und oben den Namen „Wetter“ eingeben.</li>
+      <li>Home-Bildschirm lange drücken, oben links <b>+</b>, „Scriptable“ wählen, Größe wählen, „Widget hinzufügen“. Dann das Widget antippen: Script „Wetter“, Parameter <code>wien</code> oder <code>salzburg</code>.</li>
+    </ol>
+    <button class="chip" id="copy-widget" type="button">Code kopieren</button>
+    <p class="note" id="copy-msg" aria-live="polite"></p>
+  </section>
+
+  <footer class="foot">
+    <p>Prognosen: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Messwerte und Radar-Kurzfristprognose: GeoSphere Austria (CC BY 4.0); die Messwerte sind ungeprüfte Rohdaten.</p>
+    <p>Kein Tracking, keine Werbung, keine Cookies.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

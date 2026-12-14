@@ -1,4 +1,4 @@
-# Wetter-App (privat) – Phase 1 und 2: Datensammler, Trefferquote, „Jetzt“ und Zusammenfassung
+# Wetter-App (privat) – Datensammler, Trefferquote, „Jetzt“, Website und Widget
 
 Diese Wetter-App ist nur für mich (Wien und Salzburg). Phase 1 baut das Fundament:
 Alle 3 Stunden holt ein kleines Programm auf GitHub die Prognosen von vier Wettermodellen und die
@@ -135,6 +135,52 @@ darum sind sie ohne Anmeldung erreichbar, zum Beispiel
 * **Die Modelle sind noch nicht gewichtet.** Alle zählen gleich. Erst wenn die Trefferquote aus Phase 1 genug Daten hat, kann das Gewicht daran hängen.
 * Die Station liegt nicht an der Stadtmitte; „Jetzt“ ist der Wert dieser Station.
 
+## Phase 3: Website (App auf dem iPhone) und Widget
+
+**Adresse der Website:** <https://average-c0der.github.io/wetter-app/> (GitHub Pages, liefert den Branch `live` aus).
+Dort liegt alles zusammen: die Seite, `wien/weather.json`, `salzburg/weather.json`, `evaluation.json` und das Widget-Skript `Wetter.js`.
+Jeder Lauf der beiden Workflows ersetzt den Branch `live` komplett und aktualisiert damit auch die Seite.
+
+### Die Seite als App auf den Home-Bildschirm (iPhone)
+
+1. Auf dem iPhone in **Safari** die Adresse oben öffnen. (Es muss Safari sein, andere Browser können das nicht immer.)
+2. Unten auf das **Teilen-Symbol** (Quadrat mit Pfeil nach oben) tippen.
+3. Nach unten scrollen und **„Zum Home-Bildschirm“** wählen, dann oben rechts **„Hinzufügen“**.
+4. Ab jetzt öffnet das Symbol „Wetter“ die Seite wie eine App, ohne Adressleiste. Sie startet auch ohne Netz mit dem zuletzt gespeicherten Stand.
+
+Was die Seite zeigt: oben das aktuelle Wetter aus der Messung mit dem Satz, der Modellübereinstimmung, Station samt Entfernung und Alter der Messung
+und den Regenstreifen der nächsten 3 Stunden; darunter ein Diagramm der nächsten 48 Stunden (Temperatur, Regen, Wind, mit Finger scrubben, viermal
+dieselbe feste Farbe pro Modell), dazu eine Tabellenansicht; zuletzt die gemessene Trefferquote pro Modell und Vorlaufzeit. Hell und Dunkel folgen der Einstellung des iPhones.
+Kein Tracking, keine Werbung, keine Cookies; gespeichert wird nur die zuletzt geladene Datei auf dem Gerät.
+
+### Das Widget (Home- und Sperrbildschirm)
+
+Das Widget läuft über die kostenlose App **Scriptable** und liest dieselben `weather.json`.
+
+1. **Scriptable** aus dem App Store laden und einmal öffnen.
+2. Auf der Website ganz unten im Bereich „Widget“ auf **„Code kopieren“** tippen. Das legt den Widget-Code in die Zwischenablage.
+3. In Scriptable oben rechts auf **+** tippen, den Code **einfügen**, oben den Namen **Wetter** eingeben. Fertig. (Probelauf: das Dreieck unten rechts.)
+4. **Home-Bildschirm:** Leere Stelle lange drücken → oben links **+** → „Scriptable“ → Größe wählen (klein oder mittel) → „Widget hinzufügen“. Dann das Widget antippen und einstellen:
+   *Script* = Wetter, *Parameter* = `wien` oder `salzburg` (leer = Wien).
+5. **Sperrbildschirm (iOS 16 oder neuer):** Sperrbildschirm lange drücken → „Anpassen“ → Bereich unter der Uhr oder über der Uhr antippen → „Scriptable“ → Widget wählen → ebenfalls antippen und Script/Parameter einstellen.
+   Es gibt drei Formen: rund (nur Temperatur), rechteckig (Temperatur und Satz) und eine Textzeile (z. B. „5° Regen endet bald“).
+
+Falls „Code kopieren“ nicht klappt: Die Datei `Wetter.js` auf der Website öffnen, Text lange drücken, „Alles auswählen“, „Kopieren“.
+
+**Ehrlich zum Widget:**
+
+* **Nicht live.** iOS entscheidet, wann ein Widget sich erneuert, meist alle 15 bis 60 Minuten, manchmal seltener. Das Widget bittet um 15 Minuten, bekommt es aber nicht garantiert.
+  Deshalb steht immer dabei, **wie alt die Messung ist**. Ist die Datei älter als 3 Stunden, erscheint ein Warnzeichen; ohne Netz zeigt das Widget den zuletzt gespeicherten Stand mit „Offline“.
+* **Nicht auf einem echten iPhone getestet.** Ich habe die Logik und alle Texte mit einem nachgebauten Scriptable gegen echte Daten geprüft und jeden verwendeten Funktionsnamen gegen die Scriptable-Typdefinitionen abgeglichen.
+  Wie es auf deinem Display aussieht (Schriftgrößen, Umbrüche), kann ich nicht sehen. Wenn etwas abgeschnitten ist, sag mir Gerät und Größe, dann passe ich es an.
+* Die offizielle Scriptable-Dokumentation war am 14.12.2026 nur teilweise erreichbar (die Seite `docs.scriptable.app` lieferte eine 404-Fehlerseite).
+
+### Hinweise zum Betrieb
+
+* Die Seite lädt die Daten mit einem Zeitstempel in der Adresse, damit nicht die Zwischenspeicher von GitHub (bis zu 10 Minuten bei Pages, 5 Minuten bei `raw`) veraltete Dateien liefern.
+* Nach dem Veröffentlichen braucht GitHub Pages meist 1 bis 2 Minuten, bis die neue Version online ist.
+* Wenn sich nach einem Update die Seite nicht ändert: App vom Home-Bildschirm schließen und neu öffnen. Der Service Worker liefert zuerst die gespeicherte Version und holt die neue im Hintergrund.
+
 ## Wann gibt es brauchbare Zahlen?
 
 * **Nach ca. 1 Tag:** erste Zahlen, aber noch Zufall. Die Tabelle warnt, solange weniger als 100 Stunden pro Zeile ausgewertet sind.
@@ -160,7 +206,7 @@ ein anderer Datenweg, siehe „Mögliche Abkürzung“ unten).
 
 ## Was (noch) nicht geht
 
-* Keine Website und kein Widget. Das kommt in Phase 3.
+* Kein Push bei Regen, kein persönliches Gefühlt-Profil, kein Morgen-Briefing (kommt später, wenn gewünscht).
 * Keine Aussage über Bewölkung, Böen, Schnee oder Gewitter.
 * Prognosen über 3 Tage hinaus werden nicht gespeichert und nicht bewertet.
 

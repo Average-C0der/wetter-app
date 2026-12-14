@@ -19,3 +19,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements-dev.txt
       - run: python -m pytest -q
+      - name: JavaScript syntax (website and widget)
+        run: |
+          node --check site/app.js
+          node --check site/sw.js
+      - name: Widget logic against a mocked Scriptable
+        run: node widget/test_widget.js tests/fixtures/weather_wien.json
