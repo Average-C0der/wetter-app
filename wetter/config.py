@@ -36,6 +36,11 @@ class Config:
     lead_buckets_hours: tuple[float, ...]
     lead_tolerance_hours: float
     rain_threshold_mm: float
+    # Phase 2 ("now" and summary)
+    summary_horizon_hours: float = 12.0
+    station_max_age_minutes: float = 40.0
+    forecast_max_age_hours: float = 9.0
+    nowcast_rain_mm: float = 0.1  # INCA nowcast step counts as "rain" from this amount
 
     def station_to_place(self) -> dict[str, str]:
         return {s.id: p.id for p in self.places for s in p.stations}
@@ -79,6 +84,7 @@ def load_config(path: str | Path) -> Config:
         raise ValueError("config.json: at least one model is required")
 
     ev = raw["evaluation"]
+    sm = raw.get("summary", {})
     return Config(
         places=places,
         models=models,
@@ -88,4 +94,8 @@ def load_config(path: str | Path) -> Config:
         lead_buckets_hours=tuple(float(x) for x in ev["lead_buckets_hours"]),
         lead_tolerance_hours=float(ev["lead_tolerance_hours"]),
         rain_threshold_mm=float(ev["rain_threshold_mm"]),
+        summary_horizon_hours=float(sm.get("horizon_hours", 12)),
+        station_max_age_minutes=float(sm.get("station_max_age_minutes", 40)),
+        forecast_max_age_hours=float(sm.get("forecast_max_age_hours", 9)),
+        nowcast_rain_mm=float(sm.get("nowcast_rain_mm_per_15min", 0.1)),
     )

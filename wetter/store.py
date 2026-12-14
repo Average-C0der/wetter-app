@@ -20,7 +20,7 @@ from .models import (
     ForecastRow,
     ObservationRow,
 )
-from .timeutil import month_key
+from .timeutil import iso_z, month_key
 
 
 def _file(data_dir: Path, kind: str, month: str) -> Path:
@@ -111,3 +111,23 @@ def last_observation_time(data_dir: Path, place: str) -> datetime | None:
             if row.place == place and (latest is None or row.observed_at > latest):
                 latest = row.observed_at
     return latest
+
+
+# --- recent data (for building the live JSON quickly) ------------------------
+
+
+def read_recent_forecasts(data_dir: Path, since: datetime) -> Iterator[ForecastRow]:
+    """Forecasts fetched at or after `since` (reads only the two newest monthly files)."""
+    cutoff = iso_z(since)
+    for path in _month_files(data_dir, "forecasts")[-2:]:
+        for record in _read(path):
+            if record["fetched_at"] >= cutoff:  # fixed-format ISO strings sort chronologically
+                yield ForecastRow.from_csv(record)
+
+
+def read_recent_observations(data_dir: Path, since: datetime) -> Iterator[ObservationRow]:
+    cutoff = iso_z(since)
+    for path in _month_files(data_dir, "observations")[-2:]:
+        for record in _read(path):
+            if record["observed_at"] >= cutoff:
+                yield ObservationRow.from_csv(record)

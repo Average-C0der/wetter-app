@@ -25,6 +25,12 @@
   "forecast_horizon_hours": 54,
   "observation_window_hours": 8,
   "observation_max_backfill_hours": 168,
+  "summary": {
+    "horizon_hours": 12,
+    "station_max_age_minutes": 40,
+    "forecast_max_age_hours": 9,
+    "nowcast_rain_mm_per_15min": 0.1
+  },
   "evaluation": {
     "lead_buckets_hours": [3, 12, 24, 48],
     "lead_tolerance_hours": 2,
